@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Lakehouse",
+    "displayName": "lh_public_holidays",
+    "description": ""
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "240ee423-d0be-932e-4114-148cf1c126de"
+  }
+}
